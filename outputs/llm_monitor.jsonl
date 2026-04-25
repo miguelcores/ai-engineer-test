@@ -1,0 +1,12 @@
+{"provider": "nvidia", "mode": "Return exactly this JSON object and nothing else: {\"health\":\"ok\"}", "success": false, "duration_ms": 187, "error": "http_404: 404 page not found\n", "timestamp": 1777136642}
+{"provider": "openrouter", "mode": "Return exactly this JSON object and nothing else: {\"health\":\"ok\"}", "success": false, "duration_ms": 281, "error": "http_400: {\"error\":{\"message\":\"Input required: specify \\\"prompt\\\" or \\\"messages\\\"\",\"code\":400},\"user_id\":\"user_31sn3K0gzKGYIv18B0lFJ2cSkhd\"}", "timestamp": 1777136643}
+{"provider": "nvidia", "mode": "text_only", "success": false, "duration_ms": 87, "error": "http_404: 404 page not found\n", "timestamp": 1777136643}
+{"provider": "openrouter", "mode": "text_only", "success": true, "duration_ms": 62158, "error": null, "timestamp": 1777136705}
+{"provider": "nvidia", "mode": "text_only", "success": false, "duration_ms": 75, "error": "http_404: 404 page not found\n", "timestamp": 1777136705}
+{"provider": "openrouter", "mode": "text_only", "success": true, "duration_ms": 3016, "error": null, "timestamp": 1777136708}
+{"provider": "nvidia", "mode": "probe_text", "success": false, "duration_ms": 151, "error": "http_404: 404 page not found\n", "timestamp": 1777136709}
+{"provider": "openrouter", "mode": "probe_text", "success": false, "duration_ms": 8065, "error": "timeout", "timestamp": 1777136717}
+{"provider": "nvidia", "mode": "raw_pdf", "success": false, "duration_ms": 92, "error": "http_404: 404 page not found\n", "timestamp": 1777136718}
+{"provider": "nvidia", "mode": "text_only", "success": false, "duration_ms": 79, "error": "http_404: 404 page not found\n", "timestamp": 1777136718}
+{"provider": "openrouter", "mode": "raw_pdf", "success": false, "duration_ms": 678, "error": "http_400: {\"error\":{\"message\":\"Failed to parse probe.pdf\",\"code\":400,\"metadata\":{\"provider_name\":null}},\"user_id\":\"user_31sn3K0gzKGYIv18B0lFJ2cSkhd\"}", "timestamp": 1777136718}
+{"provider": "openrouter", "mode": "text_only", "success": true, "duration_ms": 30943, "error": null, "timestamp": 1777136749}

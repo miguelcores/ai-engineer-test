@@ -1,0 +1,79 @@
+[
+  {
+    "source_file": "238595764.pdf",
+    "document_fund_name": "YFS Knox Total Return Fund",
+    "primary_share_class": null,
+    "fund_answers": [
+      {
+        "class_name": "Founder Net Income Shares",
+        "fund_name": "YFS Knox Total Return Fund",
+        "isin": "GB00BYZZBM62",
+        "risk_indicator": "NURS-KII 5/7",
+        "is_primary": true,
+        "relevance": "covered",
+        "answers": {
+          "What is the ISIN?": "GB00BYZZBM62",
+          "What does the fund invest in?": "The objective of the Fund is to seek to maximise total return whilst maintaining a balanced return between the provision of income and capital growth over a period of at least 5 years. The investment policy by which the YFS Knox Total Return Fund will seek to achieve its objective is to invest in a diversified global portfolio mainly of equities (40% - 80%) and bonds (0% - 60%) either directly or indirectly.",
+          "What is the holding period?": "at least 5 years",
+          "What are the fees?": "Initial charge: NIL; Ongoing charge: 1.90%; Notes: *The OCF is the total expenses paid by the fund (excluding bank overdraft interest), annualised, against its average net asset value. The OCF will fluctuate as the average net assets and costs change. The OCF is updated following the publication of accounts for the periods ending February and August. *Please note as of the 23rd of February 2026, the fund will be changing to daily pricing."
+        }
+      },
+      {
+        "class_name": "Class A Net Income Shares",
+        "fund_name": "YFS Knox Total Return Fund",
+        "isin": "GB00BQKRG713",
+        "risk_indicator": "NURS-KII 5/7",
+        "is_primary": true,
+        "relevance": "covered",
+        "answers": {
+          "What is the ISIN?": "GB00BQKRG713",
+          "What does the fund invest in?": "The objective of the Fund is to seek to maximise total return whilst maintaining a balanced return between the provision of income and capital growth over a period of at least 5 years. The investment policy by which the YFS Knox Total Return Fund will seek to achieve its objective is to invest in a diversified global portfolio mainly of equities (40% - 80%) and bonds (0% - 60%) either directly or indirectly.",
+          "What is the holding period?": "at least 5 years",
+          "What are the fees?": "Initial charge: NIL; Ongoing charge: 1.41%; Notes: *The OCF is the total expenses paid by the fund (excluding bank overdraft interest), annualised, against its average net asset value. The OCF will fluctuate as the average net assets and costs change. The OCF is updated following the publication of accounts for the periods ending February and August. *Please note as of the 23rd of February 2026, the fund will be changing to daily pricing."
+        }
+      }
+    ]
+  },
+  {
+    "source_file": "239038469.pdf",
+    "document_fund_name": "AB China A Shares Equity Portfolio",
+    "primary_share_class": "I CNH",
+    "fund_answers": [
+      {
+        "class_name": "I CNH",
+        "fund_name": "AB China A Shares Equity Portfolio",
+        "isin": "LU1238072786",
+        "risk_indicator": "SRI 4/7",
+        "is_primary": true,
+        "relevance": "covered",
+        "answers": {
+          "What is the ISIN?": "LU1238072786",
+          "What does the fund invest in?": "Seeks long-term capital appreciation by: Investing primarily in Chinese A-share stocks that possess both attractive valuation and compelling return potential; Constructing a portfolio of high-conviction investments from across multiple industries or sectors; Employing a disciplined, bottom-up approach that combines fundamental research with proprietary quantitative tools to identify attractive investment opportunities while managing risk",
+          "What is the holding period?": "5 years (recommended)",
+          "What are the fees?": "Max entry charge: 1.50%; Exit charge: none; Ongoing charge: 1.19%; Performance fee: none; Notes: Ongoing charges include fees and certain expenses of the Portfolio as of the most recent KID, and may be subject to a cap which is reflected above if applicable. Full details of the charges are available in the Portfolio’s prospectus. *This is the maximum figure; the entry charge may be less than this. **Ongoing Charge include management fees and other administrative or operating costs. This is an estimate based on actual costs over the last year."
+        }
+      }
+    ]
+  },
+  {
+    "source_file": "239040875.pdf",
+    "document_fund_name": "AB Emerging Markets Growth Portfolio",
+    "primary_share_class": "I USD",
+    "fund_answers": [
+      {
+        "class_name": "I USD",
+        "fund_name": "AB Emerging Markets Growth Portfolio",
+        "isin": "LU0079455316",
+        "risk_indicator": "SRRI 6/7",
+        "is_primary": true,
+        "relevance": "covered",
+        "answers": {
+          "What is the ISIN?": "LU0079455316",
+          "What does the fund invest in?": "Seeks long-term growth of capital by: Investing primarily in stocks of emerging markets companies with strong fundamentals that offer compelling growth potential; Focusing on businesses with solid, durable growth, strong and sustainable competitive advantages, high returns on invested capital and robust free-cash-flow generation; Emphasizing sustainable, long-term growth rather than more volatile, cyclical growth",
+          "What is the holding period?": "Not found in document.",
+          "What are the fees?": "Max entry charge: 1.50%; Exit charge: none; Ongoing charge: 1.05%; Performance fee: none; Notes: Ongoing charges include fees and certain expenses of the Portfolio as of the most recent KIID, and may be subject to a cap which is reflected above if applicable. Full details of the charges are available in the Portfolio’s prospectus. *This is the maximum figure; the entry charge may be less than this."
+        }
+      }
+    ]
+  }
+]

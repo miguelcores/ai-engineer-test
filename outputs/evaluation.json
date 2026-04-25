@@ -1,0 +1,86 @@
+{
+  "overall_completeness": 0.958,
+  "covered_overall_completeness": 0.958,
+  "required_fields": [
+    "isin",
+    "fund_name",
+    "investment_strategy",
+    "holding_period",
+    "risk_indicator",
+    "costs"
+  ],
+  "documents_count": 3,
+  "funds_count": 4,
+  "covered_funds_count": 4,
+  "per_document": [
+    {
+      "source_file": "238595764.pdf",
+      "document_fund_name": "YFS Knox Total Return Fund",
+      "primary_share_class": null,
+      "funds_count": 2,
+      "covered_funds_count": 2,
+      "average_completeness": 1.0,
+      "covered_average_completeness": 1.0
+    },
+    {
+      "source_file": "239038469.pdf",
+      "document_fund_name": "AB China A Shares Equity Portfolio",
+      "primary_share_class": "I CNH",
+      "funds_count": 1,
+      "covered_funds_count": 1,
+      "average_completeness": 1.0,
+      "covered_average_completeness": 1.0
+    },
+    {
+      "source_file": "239040875.pdf",
+      "document_fund_name": "AB Emerging Markets Growth Portfolio",
+      "primary_share_class": "I USD",
+      "funds_count": 1,
+      "covered_funds_count": 1,
+      "average_completeness": 0.833,
+      "covered_average_completeness": 0.833
+    }
+  ],
+  "per_fund": [
+    {
+      "source_file": "238595764.pdf",
+      "class_name": "Founder Net Income Shares",
+      "isin": "GB00BYZZBM62",
+      "is_primary": true,
+      "relevance": "covered",
+      "filled_fields": 6,
+      "total_fields": 6,
+      "completeness": 1.0
+    },
+    {
+      "source_file": "238595764.pdf",
+      "class_name": "Class A Net Income Shares",
+      "isin": "GB00BQKRG713",
+      "is_primary": true,
+      "relevance": "covered",
+      "filled_fields": 6,
+      "total_fields": 6,
+      "completeness": 1.0
+    },
+    {
+      "source_file": "239038469.pdf",
+      "class_name": "I CNH",
+      "isin": "LU1238072786",
+      "is_primary": true,
+      "relevance": "covered",
+      "filled_fields": 6,
+      "total_fields": 6,
+      "completeness": 1.0
+    },
+    {
+      "source_file": "239040875.pdf",
+      "class_name": "I USD",
+      "isin": "LU0079455316",
+      "is_primary": true,
+      "relevance": "covered",
+      "filled_fields": 5,
+      "total_fields": 6,
+      "completeness": 0.833
+    }
+  ]
+}
